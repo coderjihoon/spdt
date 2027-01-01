@@ -45,7 +45,10 @@ t.src=v;s=b.getElementsByTagName(e)[0];
 s.parentNode.insertBefore(t,s)}(window,document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
 fbq('init','1745198020069886');
-fbq('track','PageView');`}
+fbq('track','PageView');
+document.addEventListener('click',function(e){
+if(e.target.closest&&e.target.closest('a[href^="https://open.kakao.com/"]'))fbq('track','Contact');
+});`}
         </Script>
       </head>
       <body>

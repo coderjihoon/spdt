@@ -4,7 +4,7 @@ export const applySiteConfig = {
   description:
     "상세페이지에서 고객이 멈추는 지점을 찾습니다. 정보 순서와 문장, 디자인을 보고, 구매를 막는 요소와 개선 방향을 정리합니다.",
   email: "hello@spdt.studio",
-  ctaHref: "/#diagnosis-form",
+  ctaHref: "https://open.kakao.com/me/spdt",
   emailHref:
     "mailto:hello@spdt.studio?subject=%EC%83%81%ED%8E%98%EB%8B%A5%ED%84%B0%20%EB%AC%B4%EB%A3%8C%20%EC%A7%84%EB%8B%A8%20%EC%8B%A0%EC%B2%AD",
   promo: "제품 URL 또는 상세페이지 이미지 하나만 보내주세요. 무료로 진단해드립니다.",
@@ -87,12 +87,6 @@ export const applyProcessSteps = [
   },
 ];
 
-export const applyFormChecklist = [
-  "제품 URL",
-  "상세페이지 이미지 또는 캡처",
-  "현재 고민 한 줄",
-];
-
 export const applyFaqItems = [
   {
     question: "무료 진단은 정말 무료인가요?",
@@ -132,6 +126,6 @@ export const applyFooterLinks = [
   { label: "작업물", href: "/works" },
   { label: "진단 항목", href: "/#diagnosis" },
   { label: "전달 예시", href: "/#report-preview" },
-  { label: "무료 신청", href: "/#diagnosis-form" },
+  { label: "무료 신청", href: "https://open.kakao.com/me/spdt" },
   { label: "FAQ", href: "/#faq" },
 ];

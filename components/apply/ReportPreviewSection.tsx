@@ -1,3 +1,5 @@
+import { applySiteConfig } from "@/data/apply";
+
 const T = {
   accent: "#004EE0",
   border: "#E1E2E4",
@@ -69,7 +71,7 @@ export function ReportPreviewSection() {
           <p className="mt-5 max-w-[480px] text-[16px] leading-7 text-slate-600">
             상세페이지의 문제와 개선 방향을 한눈에 확인하세요.
           </p>
-          <a href="#diagnosis-form" className="mt-7 inline-flex items-center justify-center rounded-[12px] bg-[#004EE0] px-7 py-4 text-[12px] font-medium text-white transition hover:bg-[#042E7B]">
+          <a href={applySiteConfig.ctaHref} target="_blank" rel="noopener noreferrer" className="mt-7 inline-flex items-center justify-center rounded-[12px] bg-[#004EE0] px-7 py-4 text-[12px] font-medium text-white transition hover:bg-[#042E7B]">
             내 상세페이지도 진단받기 →
           </a>
         </div>

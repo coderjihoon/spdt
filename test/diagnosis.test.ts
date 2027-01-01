@@ -63,6 +63,7 @@ test("원본에서 확인되지 않은 가격과 구독 주장은 진단을 발�
   assert.throws(() => finalizeReport({ ...report, problems: [{ relatedItem: ITEMS[0], problem: "60,000원 가격 오류", why: "", direction: "" }] }, source), DiagnosisInputError);
   assert.throws(() => finalizeReport({ ...report, nextAction: "정기구독 상품의 혜택을 수정하세요." }, source), DiagnosisInputError);
   assert.throws(() => finalizeReport({ ...report, productName: "다른 상품" }, source), DiagnosisInputError);
+  assert.throws(() => finalizeReport({ ...report, summary: "60,000원 구독" }, source), (error: DiagnosisInputError) => /60000원/.test(error.reason) && /구독/.test(error.reason));
   assert.throws(() => finalizeReport({ ...report, items: report.items.map((item) => item.name === "가격·혜택 제시" ? { ...item, confirmed: true } : item) }, { ...source, prices: [] }), DiagnosisInputError);
 });
 

@@ -8,7 +8,14 @@
 상세 본문의 이미지와 텍스트를 화면 순서대로 수집하고 보고서를 생성해야 한다.
 운영자의 상품별 조작이나 네이버 계정 쿠키·비밀번호·세션의 서버 전송에 의존하지 않는다.
 
-**현재 이 기준은 미충족이다.** Chrome 확장 프로그램 경로의 성공은 서버 독립 실행의 증거가 아니다.
+**2026-12-31 갱신: 서버 수집 1건 성공, 전체 기준은 아직 미충족.** Apify Zen Studio Actor로
+피쥬키 상세 본문(HTML 약 21만 자, 이미지 70장)을 약 79초에 수집했다. 로그인·운영자 Chrome은
+쓰지 않았다. `lib/naver-apify.ts`로 신청 흐름에 연결했으며, 실패하면 온라인인 운영자 Chrome이
+이어받는다. 2027-01-01 로컬 신청에서는
+약 14초에 수집했고, 저장된 본문으로 진단을 재개해 보고서까지 생성했다(분석 109초).
+이메일은 Gmail 인증 오류(535)로 미발송이다. 다른 판매자·브랜드스토어의 성공률은 미검증이다.
+
+아래는 이전 시도의 기록이다. Chrome 확장 프로그램 경로의 성공은 서버 독립 실행의 증거가 아니다.
 
 ## 확인한 근거
 
@@ -29,6 +36,7 @@
 | Syphoon 발급 NaverPDPKey 상품 API | HTTP 200, 상품 JSON 42,233자. `detailContents`는 `editorType`과 `excessDetailContentText: false`만 포함 | 상품 메타데이터는 수집하지만 판매자 상세 본문은 포함하지 않음 |
 | Syphoon PDP 본문 콘텐츠 API | HTTP 501, `Request failed. You won't be charged for this request` | 상세 본문 API 미지원 또는 요청 형식 불일치. 본문 수집 실패 |
 | 로그인 정보 없는 로컬 headless Chrome (`lib/smartstore`) | 2026-10-07 피쥬키 URL 시험에서 `BLOCKED` 반환 | 이 경로를 서버에 연결할 근거가 없음 |
+| Apify Zen Studio Actor의 상세 본문 옵션 | 2026-12-31 피쥬키 1건: `detailContentHtml` 210,036자, 이미지 70장 모두 HTTP 200, 실행 약 79초 | 본문 수집 성공. 표본 1건이라 성공률은 미검증 |
 
 Cloudflare 응답과 Apify 표본은 로컬 `output/naver-server-probe/`에 저장했다.
 공급자 테스트에는 운영자 Chrome의 네이버 세션을 전달하지 않았다.
@@ -42,6 +50,8 @@ Syphoon 신규 발급 키로 상품 API 파일럿을 수행했다. PDP 키는 �
 `.env.local`에서 읽고 응답 요약만 출력한다.
 
 ## 다음 진행 조건
+
+사용자 승인으로 피쥬키 1건을 시험해 성공했다. 추가 유료 시험은 다시 승인을 받는다.
 
 네이버 커머스API 담당자는 [타 스마트스토어 상품의 상세 본문을 추출하는 공식 API는 제공하지 않으며](https://github.com/commerce-api-naver/commerce-api/discussions/1900), 판매자용 애플리케이션은 본인 스토어 상품만 처리할 수 있다고 답했다. 따라서 고객의 임의 상품 URL만 받는 이 서비스는 커머스API만으로 구현할 수 없다.
 

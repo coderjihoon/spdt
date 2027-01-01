@@ -34,7 +34,7 @@ export function useDiagnosisSubmit() {
       if (payload.queued) {
         window.clearInterval(progressTimer);
         setProgressPercent(50);
-        setProgress("운영자 Chrome에서 상세정보를 자동 수집하고 있어요. 브라우저를 닫아도 이메일로 결과를 보내드립니다.");
+        setProgress("스마트스토어 상세정보를 자동으로 가져오고 있어요. 보통 몇 분 정도 걸리며, 브라우저를 닫아도 이메일로 결과를 보내드립니다.");
         for (let attempt = 0; attempt < 180; attempt++) {
           const response = await fetch(`/api/diagnoses/${payload.accessToken}/status`, { cache: "no-store" });
           const state = await response.json() as { status: string; message?: string; reportUrl?: string };

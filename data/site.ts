@@ -4,7 +4,7 @@ export const siteConfig = {
   description:
     "브랜드와 셀러가 플랫폼 의존 없이 직접 신뢰를 만들 수 있도록 고객의 구매 판단에 필요한 상세페이지를 기획하고 디자인합니다.",
   email: "hello@spdt.studio",
-  ctaHref: "/apply",
+  ctaHref: "https://open.kakao.com/me/spdt",
   promo: "제품 URL만 보내도 무료로 진단해드립니다.",
 };
 
@@ -385,5 +385,5 @@ export const footerLinks = [
   { label: "서비스", href: "#trust" },
   { label: "포트폴리오", href: "#portfolio" },
   { label: "패키지", href: "#packages" },
-  { label: "문의", href: "/apply" },
+  { label: "문의", href: "https://open.kakao.com/me/spdt" },
 ];

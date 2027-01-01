@@ -13,7 +13,7 @@ export function PortfolioSection() {
     <section id="portfolio" aria-labelledby="portfolio-title" className="overflow-hidden bg-[#111] py-20 lg:py-[140px]">
       <div className="mx-auto mb-10 max-w-[1280px] px-4 sm:px-6 lg:mb-14 lg:px-10">
         <p className="text-[14px] font-medium tracking-[0.18em] text-slate-400">PORTFOLIO</p>
-        <h2 id="portfolio-title" className="mt-3 text-[38px] font-medium leading-[1.08] tracking-[-0.04em] text-white sm:text-[44px] lg:text-[52px]">제품의 장점을, 고객의 구매 이유로.</h2>
+        <h2 id="portfolio-title" className="mt-3 text-[38px] font-medium leading-[1.08] tracking-[-0.04em] text-white sm:text-[44px] lg:text-[52px]">제품의 장점을,<br />고객의 구매 이유로.</h2>
         <p className="mt-5 max-w-[620px] text-[15px] leading-7 text-slate-300">제품마다 다른 문제를 살펴보고, 정보의 순서와 문장을 다듬은 작업을 모았습니다.</p>
       </div>
       <div className="grid grid-cols-1 md:grid-cols-2">

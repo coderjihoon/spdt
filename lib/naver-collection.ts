@@ -36,8 +36,8 @@ export async function fetchDetailImage(value: string) {
   const host = new URL(value).hostname.toLowerCase();
   if (!(host === "pstatic.net" || host.endsWith(".pstatic.net") || host === "naver.net" || host.endsWith(".naver.net"))) throw new Error("허용되지 않은 상세 이미지 주소입니다.");
   await validatePublicHttpsUrl(value);
-  const response = await fetch(value, { redirect: "error", signal: AbortSignal.timeout(12000), headers: { Accept: "image/jpeg,image/png,image/webp" } });
-  if (!response.ok || !["image/jpeg", "image/png", "image/webp"].includes(response.headers.get("content-type")?.split(";")[0] ?? "")) throw new Error("상세 이미지를 읽지 못했습니다.");
+  const response = await fetch(value, { redirect: "error", signal: AbortSignal.timeout(12000), headers: { Accept: "image/jpeg,image/png,image/webp,image/gif" } });
+  if (!response.ok || !["image/jpeg", "image/png", "image/webp", "image/gif"].includes(response.headers.get("content-type")?.split(";")[0] ?? "")) throw new Error("상세 이미지를 읽지 못했습니다.");
   const length = Number(response.headers.get("content-length") || 0);
   if (length > 15 * 1024 * 1024) throw new Error("상세 이미지가 너무 큽니다.");
   const bytes = Buffer.from(await response.arrayBuffer());

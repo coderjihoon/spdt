@@ -1,7 +1,7 @@
 import Image from "next/image";
 import type { Metadata } from "next";
 
-const diagnosisHref = "/#diagnosis-form";
+const diagnosisHref = "https://open.kakao.com/me/spdt";
 const consultHref = "https://open.kakao.com/me/spdt";
 
 export const metadata: Metadata = {
@@ -46,7 +46,7 @@ export default function StoryPage() {
           <a href="/" className="text-lg font-semibold tracking-[-0.03em] focus-visible:rounded focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#004EE0]">
             <Image src="/logo%20final2.png" alt="상페닥터" width={1154} height={339} className="h-8 w-auto sm:h-9" priority />
           </a>
-          <a href={diagnosisHref} className="rounded-lg bg-[#004EE0] px-4 py-2.5 text-sm font-semibold text-white hover:bg-[#003DB2] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#004EE0]">
+          <a href={diagnosisHref} target="_blank" rel="noopener noreferrer" className="rounded-lg bg-[#004EE0] px-4 py-2.5 text-sm font-semibold text-white hover:bg-[#003DB2] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#004EE0]">
             무료 진단 시작하기
           </a>
         </div>
@@ -61,7 +61,7 @@ export default function StoryPage() {
             고객이 제품의 가치를 이해하고 믿을 수 있도록, 먼저 구매를 망설이는 이유부터 찾아드립니다.
           </p>
           <div className="mt-10 flex flex-col gap-3 sm:flex-row">
-            <a href={diagnosisHref} className="inline-flex items-center justify-center rounded-xl bg-[#004EE0] px-6 py-4 text-sm font-semibold text-white hover:bg-[#003DB2] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#004EE0]">
+            <a href={diagnosisHref} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center rounded-xl bg-[#004EE0] px-6 py-4 text-sm font-semibold text-white hover:bg-[#003DB2] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#004EE0]">
               무료 진단 시작하기
             </a>
             <a href={consultHref} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center rounded-xl border border-slate-300 px-6 py-4 text-sm font-semibold text-slate-800 hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#004EE0]">
@@ -142,7 +142,7 @@ export default function StoryPage() {
               제품 URL이나 이미지를 보내면 먼저 고칠 요소 3가지를 정리해드립니다.
             </p>
           </div>
-          <a href={diagnosisHref} className="inline-flex shrink-0 items-center justify-center rounded-xl bg-white px-6 py-4 text-sm font-semibold text-[#003DAD] hover:bg-blue-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
+          <a href={diagnosisHref} target="_blank" rel="noopener noreferrer" className="inline-flex shrink-0 items-center justify-center rounded-xl bg-white px-6 py-4 text-sm font-semibold text-[#003DAD] hover:bg-blue-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
             무료 진단 시작하기
           </a>
         </div>
@@ -168,7 +168,7 @@ export default function StoryPage() {
             제품의 강점을 구매 이유로 정리하고, 의심이 생기는 지점에는 근거를 놓습니다. 무료 진단으로 지금 페이지에서 시작할 부분을 찾아보세요.
           </p>
           <div className="mt-9 flex flex-col gap-3 sm:flex-row">
-            <a href={diagnosisHref} className="inline-flex items-center justify-center rounded-xl bg-[#004EE0] px-6 py-4 text-sm font-semibold text-white hover:bg-[#003DB2] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#004EE0]">
+            <a href={diagnosisHref} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center rounded-xl bg-[#004EE0] px-6 py-4 text-sm font-semibold text-white hover:bg-[#003DB2] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#004EE0]">
               무료 진단 시작하기
             </a>
             <a href={consultHref} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center rounded-xl border border-slate-300 px-6 py-4 text-sm font-semibold text-slate-800 hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#004EE0]">

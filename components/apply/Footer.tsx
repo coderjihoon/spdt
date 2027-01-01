@@ -17,7 +17,7 @@ export function Footer() {
         <div className="flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between lg:min-w-[24rem]">
           <nav className="flex flex-col gap-3 text-sm text-slate-600">
             <a href="/" className="transition hover:text-slate-900">홈페이지</a>
-            {applyFooterLinks.map((link) => <a key={link.href} href={link.href} className="transition hover:text-slate-900">{link.label}</a>)}
+            {applyFooterLinks.map((link) => <a key={link.href} href={link.href} target={link.href.startsWith("http") ? "_blank" : undefined} rel="noopener noreferrer" className="transition hover:text-slate-900">{link.label}</a>)}
           </nav>
           <p className="text-sm text-slate-400">© {new Date().getFullYear()} SPDT. All rights reserved.</p>
         </div>
